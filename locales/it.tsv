@@ -1,0 +1,697 @@
+incident_quick	Diagnosi rapida
+incident_01	Riepilogo del server
+incident_02	Servizi in errore
+incident_03	Errori gravi nelle ultime due ore
+incident_04	Porte esposte
+incident_05	Uso maggiore della CPU
+incident_06	Uso maggiore della memoria
+incident_07	Dischi pieni e inode
+incident_08	Memoria esaurita (OOM)
+incident_09	Accessi recenti
+incident_10	Errori SSH recenti
+incident_follow	Monitoraggio in tempo reale
+incident_11	Seguire il journal di sistema
+incident_12	Seguire il journal di un servizio
+incident_13	Monitorare le porte in ascolto
+incident_14	Monitorare i processi
+incident_15	Monitorare l’uso del disco
+logs_essential	Log essenziali
+logs_01	Avvisi ed errori recenti nel journal
+logs_02	Avvio attuale
+logs_03	Avvio precedente
+logs_04	Unità systemd in errore
+logs_05	Eventi recenti del kernel
+logs_06	Errori del kernel nel journal
+logs_07	Log di Debian e Ubuntu
+logs_08	Log di RHEL e Fedora
+logs_auth	Autenticazione e sicurezza
+logs_09	Tentativi SSH nel journal
+logs_10	Autenticazione su Debian e Ubuntu
+logs_11	Autenticazione su RHEL e Fedora
+logs_12	Accessi non riusciti con lastb
+logs_13	Journal di Fail2ban
+logs_14	File di log di Fail2ban
+logs_15	Jail attive di Fail2ban
+logs_16	Stato della jail sshd
+logs_apps	Log applicativi
+logs_17	Accessi Nginx
+logs_18	Errori Nginx
+logs_19	Accessi Apache
+logs_20	Errori Apache
+logs_21	Journal di Docker
+logs_22	Journal di PostgreSQL
+logs_23	Journal di MySQL e MariaDB
+logs_24	Journal di Redis
+logs_space	Spazio dei log
+logs_25	Spazio del journal
+logs_26	Spazio per directory di log
+logs_27	File di log più grandi
+logs_28	Log ruotati o compressi
+logs_cleanup	Pulizia dei log
+logs_29	Periodo di conservazione del journal
+logs_30	Limite di spazio del journal
+logs_31	Simulare la rotazione
+logs_32	Forzare la rotazione
+services_systemd	Servizi di sistema
+services_01	Servizi in errore
+services_02	Servizi in esecuzione
+services_03	Servizi abilitati
+services_04	Timer attivi
+services_05	Socket attivi
+services_06	Attività recenti di systemd
+services_07	Tempo di avvio per unità
+services_08	Percorso critico di avvio
+services_common	Stato dei servizi comuni
+services_09	SSHD
+services_10	Fail2ban
+services_11	UFW
+services_12	Docker
+services_13	Nginx
+services_14	Apache
+services_15	PostgreSQL
+services_16	MySQL / MariaDB
+services_17	Redis
+services_18	Cron
+services_details	Dettagli del servizio
+services_19	Stato e riavvii SSH
+services_20	Stato e riavvii Nginx
+services_21	Dipendenze inverse di network-online
+network_ports	Porte e connessioni
+network_01	Porte TCP e UDP per processo
+network_02	Porte TCP in ascolto
+network_03	Porte UDP in ascolto
+network_04	Connessioni stabilite
+network_05	Riepilogo socket
+network_06	Connessioni per IP remoto
+network_07	Porte in ascolto con lsof
+network_local	Rete locale e rotte
+network_08	Indirizzi IP
+network_09	Rotte
+network_10	Gateway e interfaccia
+network_11	Nodi vicini
+network_12	DNS con resolvectl
+network_13	DNS con resolv.conf
+network_14	Statistiche delle interfacce
+network_firewall	Firewall ed esposizione
+network_15	Stato dettagliato di UFW
+network_16	Regole nftables
+network_17	Regole IPv4 di iptables
+network_18	Regole NAT IPv4
+network_19	firewalld
+network_20	Tracciamento delle connessioni
+storage_mounts	Dischi e punti di montaggio
+storage_01	Uso del disco
+storage_02	Uso degli inode
+storage_03	Dispositivi a blocchi e file system
+storage_04	Albero dei montaggi
+storage_05	Montaggi attivi
+storage_06	Voci attive di fstab
+storage_07	Swap
+storage_usage	Spazio occupato
+storage_08	Directory più grandi in /
+storage_09	Directory più grandi in /var
+storage_10	File grandi
+storage_11	File eliminati ancora aperti
+storage_12	Spazio del journal
+storage_13	Spazio occupato in /var/log
+storage_large	Ricerca personalizzata
+storage_14	Directory più grandi
+storage_15	File più grandi
+storage_health	Stato dei dischi
+storage_16	Errori del disco nel kernel
+storage_17	Stato SMART di sda
+storage_18	Stato SMART di nvme0
+storage_19	RAID software
+storage_20	Volumi LVM
+storage_21	Pool ZFS
+resources_capacity	Capacità del sistema
+resources_01	Tempo di attività e carico medio
+resources_02	Memoria
+resources_03	CPU
+resources_04	Riepilogo hardware
+resources_05	Limiti di sistema sui file
+resources_06	Limiti dell’utente corrente
+resources_usage	Uso delle risorse
+resources_07	Processi per uso CPU
+resources_08	Processi per uso della memoria
+resources_09	Thread per processo
+resources_10	Memoria virtuale
+resources_11	I/O del disco
+resources_12	Statistiche del processore
+resources_13	Risorse per cgroup
+resources_pressure	Pressione sulle risorse
+resources_14	Memoria esaurita (OOM)
+resources_15	Avvisi termici del kernel
+resources_16	Carico per processore
+processes_tree	Analisi dei processi
+processes_01	Albero dei processi
+processes_02	Albero dei processi con ID
+processes_03	Processi zombie
+processes_04	Processi in attesa non interrompibile
+processes_05	Processi con più file aperti
+processes_06	Processi in ascolto
+processes_limits	Limiti e diagnostica
+processes_07	Limiti di file aperti e processi
+processes_08	Processi per utente
+processes_09	Comandi in esecuzione da più tempo
+processes_10	Servizi che usano più memoria
+users_sessions	Sessioni e accessi
+users_01	Utenti connessi
+users_02	Riepilogo sessioni
+users_03	Accessi recenti
+users_04	Ultimo accesso per account
+users_05	Accessi non riusciti
+users_accounts	Account e privilegi
+users_06	Account con shell interattiva
+users_07	Utenti con UID 0
+users_08	Gruppo sudo
+users_09	Gruppo wheel
+users_10	Regole sudoers attive
+users_11	Account bloccati
+users_12	Account senza password
+users_ssh_cron	SSH e attività pianificate
+users_13	File delle chiavi pubbliche
+users_14	Permessi della directory SSH
+users_15	Crontab dell’utente corrente
+users_16	Attività cron di sistema
+users_17	Timer di sistema
+containers_docker	Docker
+containers_01	Container in esecuzione
+containers_02	Tutti i container
+containers_03	Risorse per container
+containers_04	Spazio su disco di Docker
+containers_05	Reti Docker
+containers_06	Volumi Docker
+containers_07	Progetti Compose
+containers_08	Eventi Docker recenti
+containers_09	Log dei container attivi
+containers_10	Container in riavvio
+containers_podman	Podman
+containers_11	Container Podman attivi
+containers_12	Tutti i container Podman
+containers_13	Pod di Podman
+containers_14	Spazio su disco di Podman
+web_servers	Nginx e Apache
+web_01	Verificare la configurazione Nginx
+web_02	Host virtuali Nginx attivi
+web_03	Stato di Nginx
+web_04	Verificare la configurazione Apache
+web_05	Host virtuali Apache
+web_06	Stato di Apache
+web_tls	HTTP e TLS locali
+web_07	Porte web in ascolto
+web_08	Risposta HTTP locale
+web_09	Risposta HTTPS locale
+web_10	Scadenza dei certificati
+web_11	Rinnovi Certbot
+web_12	Log di Certbot
+web_logs	Log web
+web_13	IP più frequenti in Nginx
+web_14	Errori recenti di Nginx
+web_15	IP più frequenti in Apache
+web_16	Errori recenti di Apache
+databases_postgresql	PostgreSQL
+databases_01	Servizio PostgreSQL
+databases_02	Cluster su Debian e Ubuntu
+databases_03	Connessioni PostgreSQL
+databases_04	Dimensioni dei database
+databases_05	Log di PostgreSQL
+databases_mysql	MySQL / MariaDB
+databases_06	Servizio MySQL
+databases_07	Processi MySQL
+databases_08	Stato di MySQL
+databases_09	Uso e limite delle connessioni MySQL
+databases_10	Log di MySQL e MariaDB
+databases_redis	Redis
+databases_11	Servizio Redis
+databases_12	Statistiche Redis
+databases_13	Query Redis lente
+databases_14	Log di Redis
+app	Amministrazione Linux
+overview	Panoramica del sistema
+diagnostics	Diagnostica
+management	Amministrazione
+security	Sicurezza
+selfcheck	Verifica installazione
+review	Analisi di sicurezza
+server	Diagnostica del server
+backup	Backup
+certificates	Certificati
+ssh	Chiavi SSH
+linux	Ambiente Linux
+containers	Container
+search	Cerca
+language	Lingua
+help	Aiuto
+exit	Esci
+back	Indietro
+cancel	Annulla
+select	Scegli un’opzione
+invalid	Valore non valido. Riprova.
+cancelled	Annullato
+pause	Premi Invio per continuare
+confirm	Digita CONFIRM per continuare
+no_confirms	Evita di digitare CONFIRM. Le domande sì/no e il ripristino automatico restano attivi.
+critical	Questa operazione può modificare il sistema.
+yes	sì
+no	no
+done	Completato
+failed	Errore
+summary	Riepilogo
+missing	Dipendenza mancante
+need_root	Privilegi amministrativi richiesti
+authenticate	Autenticazione amministrativa richiesta
+unsupported	Modifiche guidate disponibili su Debian, Ubuntu, Fedora e RHEL.
+unknown	Non verificato
+na	Non applicabile
+attention	Attenzione
+ok	Conforme
+command	Comando
+purpose	Scopo
+group	Gruppo
+privilege	Privilegio
+effect	Effetto
+memory	Memoria
+disk	Disco
+uptime	Tempo di attività
+failed_units	Unità in errore
+updates	Aggiornamenti
+cached	Solo cache locale
+usage	Uso
+source	Origine
+target	Destinazione
+name	Nome
+user	Utente
+preview	Anteprima
+run	Eseguire ora?
+no_results	Nessun risultato.
+next	Avanti
+previous	Indietro
+all	Tutti
+filters	Filtri
+details	Dettagli
+duration	Durata
+warning	Nessun ripristino automatico
+incident	Analisi incidenti
+logs	Registri
+services	Servizi
+network	Rete e firewall
+storage	Archiviazione
+resources	CPU, memoria e I/O
+processes	Processi
+users	Utenti e attività pianificate
+web	Web / TLS
+databases	Database
+why_incident	Individuare i primi segni di un incidente.
+why_logs	Esaminare eventi ed errori.
+why_services	Verificare servizi, dipendenze ed errori.
+why_network	Verificare connettività ed esposizione.
+why_storage	Individuare problemi di archiviazione.
+why_resources	Individuare risorse sature.
+why_processes	Identificare processi e limiti.
+why_users	Esaminare account, accessi e attività.
+why_containers	Verificare il carico dei container.
+why_web	Controllare il server web e i certificati.
+why_databases	Esaminare connessioni e attività dei database.
+why_live	Monitoraggio in tempo reale. Ctrl+C per tornare.
+skip_live	Ignorato nell’esecuzione in serie
+why_retention	Eliminare i vecchi journal oltre il limite.
+why_simulate	Verificare la rotazione senza applicarla.
+why_rotate	Forzare la rotazione secondo la configurazione di sistema.
+choose_many	Seleziona per numero
+favorites	Preferiti della sessione
+limit	Numero massimo di risultati
+depth	Profondità delle directory
+minimum	Dimensione minima dei file
+mounts	Includere altri file system? Può richiedere tempo.
+service	Nome del servizio
+retention	Periodo di conservazione
+size	Limite di dimensione
+list_only	Solo anteprima. --run per la diagnostica in sola lettura.
+denied	Accesso negato
+arguments	Opzione non valida o incompleta
+folder	Cartella
+home	Cartella personale
+single_volume	Un volume Docker
+volumes	Volumi Docker locali
+cleanup	Verifica conservazione
+routine	Procedura di backup
+status	Stato del servizio
+renew	Simulare il rinnovo
+install	Installa
+latest	Aggiornare le copie dei certificati
+ca	Crea autorità di certificazione
+client	Emettere un certificato client
+generate	Genera
+autorun	Avvio della shell
+browse	Sfoglia comandi
+one	Aggiorna container selezionati
+upgrade	Aggiorna tutti i container
+simulate	Simula aggiornamento
+optional	Facoltativo
+pattern	Modello dei nomi di file
+exclude	Escludi
+items	Elementi separati da virgole
+days	Giorni
+weeks	Settimane
+months	Mesi
+apply_clean	Applicare la conservazione dopo l’anteprima?
+comment	Commento
+algorithm	Algoritmo
+about	Software libero, senza garanzia. Ridistribuzione con GPLv3 o successiva.
+form	/0 per annullare. Invio per accettare il valore predefinito.
+onboarding	Configurazione guidata del server
+firewall	Firewall
+packages	Utilità di sistema
+admin	Amministratore e chiave pubblica
+etc	/etc
+bashrc	.bashrc
+bash_aliases	.bash_aliases
+sshd	SSHD
+sudo	sudo
+fail2ban	Fail2ban
+docker	Docker
+podman	Podman
+verify	Verifica archivio
+estimate	Dimensione stimata dell’origine
+space	Spazio libero
+skip	Ignorato
+exists	Destinazione esistente o non sicura
+delete	Elimina definitivamente i backup elencati
+dry	Solo simulazione. Nessun dato eliminato.
+modified	File cambiato dopo l’anteprima. Operazione interrotta.
+unchanged	Invariato
+skipped_job	Nessun backup selezionato
+inc	Includere
+self_files	File di installazione
+self_path	Directory opzionale fuori da PATH
+self_permissions	Scrivibile dal gruppo o da altri
+self_read	File mancante o illeggibile
+self_exec	File non eseguibile
+self_checks	Controlli eseguiti
+self_dep	Dipendenze opzionali per funzione
+self_os	Sistema operativo
+secure_summary	Riepilogo di sicurezza
+correct	Esaminare le modifiche proposte?
+export	Salvare il rapporto?
+report	Nuovo file del rapporto
+configured	Configurazione proposta
+container_scope	Esecuzione in un container. I risultati sull’host possono variare.
+empty	Nessun controllo eseguito
+recovery	Verrà creato un backup protetto. Per SSH e firewall accedi di nuovo entro cinque minuti.
+second	Mantieni aperta la sessione. In un altro terminale accedi con chiave pubblica e verifica sudo -v.
+access	L’accesso con chiave pubblica e sudo hanno funzionato nell’altra sessione?
+access_ok	Accesso confermato dall’operatore
+actions	Azioni
+area	Esaminare questo passaggio?
+check_user	Scegliere un account esistente diverso da root.
+permission	Permessi insufficienti.
+transaction_error	Operazione incompleta. Verificare l’esito del ripristino.
+admin_select	Scegliere un account esistente
+admin_create	Creare un account locale con home e Bash
+admin_ssh	Installare una chiave pubblica?
+admin_input	Percorso o riga della chiave pubblica
+admin_add	Aggiungere la chiave mantenendo le altre
+admin_grant	Concedere privilegi amministrativi tramite il gruppo
+apt_cache	Indice locale dei pacchetti
+stale	Più di 24 ore
+available	Aggiornamenti disponibili nella cache.
+no_updates	Nessun aggiornamento trovato nella cache.
+refresh	Aggiornare l’indice dei pacchetti
+apply_updates	Applicare gli aggiornamenti. I servizi potrebbero riavviarsi.
+restart	Il sistema richiede un riavvio. Verificare manualmente.
+auto_updates	Aggiornamenti automatici
+suggest	Mostrare il comando di installazione?
+install_notice	Il pacchetto può avviare un servizio.
+jail	Attivare la jail SSH sulle porte rilevate mantenendo le altre.
+inactive	Servizio inattivo
+active	Servizio attivo
+not_found	Non trovato
+check_fail	Verifica non riuscita
+not_running	Il servizio risponde, la jail SSH no.
+ssh_context	Configurazione SSH effettiva di questa connessione
+syntax	Controllo della sintassi
+ports	Porte in ascolto
+reference	Valore suggerito
+ssh_limits	Altre connessioni e regole Match possono variare. Mantenere MFA, porte e indirizzi.
+ssh_preserve	Mantenere la password per preservare MFA.
+use	Includere nella proposta?
+fire_add	Consenti traffico
+fire_del	Rimuovere un permesso specifico
+fire_enable	Attivare UFW, bloccare gli ingressi e consentire le uscite
+protocol	Protocollo
+port	Porta
+zone	Zona attiva
+review_ports	Verificare le porte delle applicazioni e di SSH prima di attivare il firewall.
+coverage	Le regole mantengono l’accesso?
+fire_unsafe	Regole sconosciute o in conflitto. Verificare manualmente.
+fw_docker	Controllare le porte Docker separatamente. Pubblicare una porta non dimostra l’accesso da Internet.
+fire_live	Scegliere una zona attiva. Salvataggio permanente dopo la verifica dell’accesso.
+sudo_rule	Regola gestita
+sudo_grant	Aggiungere al gruppo
+sudo_revoke	Rimuovere dal gruppo
+sudo_lost	L’accesso amministrativo può essere revocato.
+sudo_context	Privilegi attuali
+sudo_audit	Verificare utente
+sudo_verify	Convalidare sudoers
+sudo_create	Creare o aggiornare una regola gestita
+sudo_remove	Rimuovere la regola gestita
+sudo_effective	Controllare i permessi effettivi sopra indicati.
+sudo_warning	Verificare l’accesso senza password.
+sudo_full	Accesso completo
+sudo_limited	Solo comandi specifici
+sudo_absolute	Percorsi assoluti degli eseguibili separati da virgole
+sudo_no_pass	Consentire l’accesso senza password?
+sudo_abort	File non gestito. Operazione rifiutata.
+restore	Configurazione precedente ripristinata
+recovery_failed	RIPRISTINO NON RIUSCITO
+restore_manual	Ripristino manuale come root
+timer	Verifica una NUOVA connessione SSH e sudo. Per mantenere le modifiche digita CONFIRM entro
+timer_check	Il nuovo accesso SSH e sudo hanno funzionato? Mantenere le modifiche?
+pending	Ripristino in sospeso
+blocked	Operazione bloccata
+check_access	Impossibile eliminare automaticamente una regola di porta SSH.
+required_timer	Impossibile programmare il ripristino. Nessuna modifica.
+docker_socket	Docker non accessibile. Privilegi elevati solo per socket Unix locali.
+docker_empty	Nessun container
+docker_review	Registrare un’eccezione per questa verifica?
+reason	Motivo senza dati riservati
+host_mode	Rete dell’host
+privileged	Container privilegiato
+docker_root	Verificare i privilegi effettivi del processo
+sensitive	Montaggio sensibile
+docker_safe	Nessun problema rilevato dai controlli
+docker_limit	Un socket in sola lettura può consentire chiamate API. Il controllo non ricrea i container.
+admin_pass	Account creato senza impostare la password. Completare la configurazione prima dell’uso.
+public	Chiave pubblica
+private	Chiave privata
+certificate	Certificato
+pair	La chiave privata non corrisponde al certificato.
+selected	Selezionati
+reverting	Ripristino del container originale
+reverted	Ripristinato
+shared	Namespace condiviso
+wait	Attesa del controllo di integrità
+short_timeout	Tempo inferiore alla stima
+estimate_time	Stima
+absolute	È necessario un percorso assoluto
+tty	È necessario un terminale interattivo
+busy	Aggiornamento già in corso
+pending_hint	Controllare il container originale prima di risolvere il ripristino in sospeso.
+recreate	Scaricare le immagini e ricreare i container selezionati. Possibile interruzione del servizio.
+local_image	Immagine creata localmente
+no_remote	Disponibilità remota non verificata.
+stop_batch	Esecuzione interrotta dopo il ripristino non riuscito.
+assume	Senza chiedere conferma
+state	Directory dello stato persistente
+health	Attesa del controllo di integrità in secondi
+image_help	Solo le immagini cambiate vengono sostituite. I container fermi restano fermi.
+need_source	Caricare con source per modificare la sessione corrente.
+backup_verify	Verrà creato un backup prima di sostituire il file.
+updated	Aggiornati
+examined	Controllati
+excluded	Esclusi
+pull	Download dell’immagine non riuscito
+transient	Stato del container non supportato
+local_only	Sono supportati solo socket Unix Docker locali.
+docker_caps	Capacità aggiuntive
+docker_port	Porta pubblicata
+restrict_state	Usare una directory privata dedicata appartenente all’utente corrente.
+incomplete	Serie di certificati incompleta
+nav_server	Diagnostica del server
+nav_security	Sicurezza e accessi
+nav_backup	Backup e conservazione
+nav_containers	Container
+nav_certificates	Certificati e chiavi
+nav_linux	Ambiente della shell
+nav_quick	Accesso rapido
+hint_server	Log, servizi, rete e prestazioni
+hint_security	SSH, sudo, firewall e controlli
+hint_backup	File, configurazione e volumi
+hint_containers	Docker, Podman e aggiornamenti Docker
+hint_certificates	Certbot, CA e chiavi SSH
+hint_linux	Bash, alias e avvio
+tag_read	Lettura
+tag_change	Modifica
+tag_delete	Può eliminare
+tag_sudo	sudo
+tag_live	In tempo reale
+tag_simulate	Simulazione
+tag_guided	Guidato
+tag_link	Scorciatoia
+tag_all	Tutti
+investigation	Indagine
+infrastructure	Infrastruttura
+applications	Applicazioni e account
+catalog	Catalogo dei comandi
+browse_all	Esplora tutti i comandi
+print_catalog	Catalogo completo
+preparation	Verifica e preparazione
+remote_access	Account e accesso remoto
+protection	Protezione
+maintenance	Manutenzione
+audit	Verifica
+admin_groups	Gruppi amministrativi
+sudo_rules	Regole sudoers
+files	File e configurazione
+retention_group	Procedure e conservazione
+docker_updates	Aggiornamenti Docker
+certbot_group	Certbot e rinnovo
+issuance	Emissione locale
+access_keys	Chiavi di accesso
+shell_files	File della shell
+nav_review	Verifica la sicurezza del server
+nav_onboarding	Prepara un nuovo server
+nav_summary	Consulta o esporta il riepilogo
+nav_admin	Configura amministratore e chiave pubblica
+nav_sudo	Gestisci i privilegi sudo
+nav_sshd	Verifica la configurazione SSH
+nav_firewall	Verifica il firewall
+nav_fail2ban	Configura Fail2ban
+nav_docker	Verifica la sicurezza di Docker
+nav_packages	Verifica le utilità di sistema
+nav_updates	Controlla e applica gli aggiornamenti
+nav_folder	Crea il backup di una cartella
+nav_home	Crea il backup della cartella personale
+nav_etc	Salva la configurazione di /etc
+nav_single_volume	Salva un volume Docker
+nav_volumes	Salva tutti i volumi Docker
+nav_routine	Avvia la procedura di backup
+hint_cleanup	Elenca i backup scaduti prima di eliminarli su richiesta.
+hint_routine	Combina /etc, cartella personale e volumi Docker. Pulizia facoltativa.
+nav_status	Verifica servizio e pianificazione
+nav_install	Installa Certbot
+hint_latest	Copia la serie completa più recente nei file *_last.pem.
+nav_ssh	Genera una coppia di chiavi SSH
+hint_ssh	Crea le chiavi pubblica e privata con Ed25519 o RSA.
+nav_inspect_docker	Ispeziona Docker
+nav_inspect_podman	Ispeziona Podman
+nav_autorun	Mostra istruzioni di avvio
+nav_bashrc	Genera .bashrc
+nav_bash_aliases	Genera .bash_aliases
+view_file	Mostra il contenuto
+save_file	Salva in un altro file
+navigate	Naviga   Invio Seleziona   o digita un’opzione
+key_overview	P
+key_review	A
+key_selfcheck	V
+key_language	L
+key_server	D
+key_previous	I
+key_next	A
+key_favorites	P
+key_print_catalog	C
+key_all	T
+screen_help	Consulta le scorciatoie, le opzioni di avvio e i comandi di esempio.
+screen_language	Scegli la lingua della sessione.
+screen_search_input	Inserisci un’azione, uno strumento o un comando da cercare.
+screen_find_input	Cerca nei nomi, nelle descrizioni e negli argomenti dei comandi.
+screen_search	Apri un’azione o cerca nel catalogo del server.
+screen_overview	Controlla risorse, servizi in errore e aggiornamenti in cache.
+screen_selfcheck	Verifica file, permessi e dipendenze di PenguinOps.
+screen_server	Scegli un modulo di diagnostica.
+screen_filters	Filtra i comandi per privilegi richiesti ed effetto sul sistema.
+screen_catalog	Seleziona i comandi da esaminare prima di eseguirli.
+screen_favorites	Ritrova i comandi contrassegnati in questa sessione.
+screen_find	Esamina i comandi che corrispondono alla ricerca.
+screen_print_catalog	Consulta i dettagli di tutti i comandi senza eseguirli.
+screen_preview	Controlla i comandi scelti, i privilegi e gli effetti.
+screen_security	Verifica accessi e protezioni del server.
+screen_review	Verifica accessi, regole di rete, aggiornamenti e sicurezza di Docker.
+screen_onboarding	Configura un amministratore e verifica le protezioni passo dopo passo.
+screen_summary	Verifica i risultati della sessione e salva un rapporto se vuoi.
+screen_admin	Scegli o crea un account e configura gli accessi SSH e sudo.
+screen_sudo	Verifica i privilegi e gestisci gli accessi amministrativi.
+screen_sudo_rule	Consenti tutti i comandi o limita sudo ad alcuni eseguibili.
+screen_firewall_rules	Scegli come modificare le regole del traffico in ingresso.
+screen_sshd	Verifica l’autenticazione SSH e le modifiche proposte.
+screen_firewall	Controlla le regole attive e le porte in ascolto prima di cambiare gli accessi.
+screen_fail2ban	Verifica il servizio e la protezione dai tentativi SSH falliti ripetuti.
+screen_docker	Controlla privilegi, montaggi e porte pubblicate dei container.
+screen_packages	Individua gli strumenti di amministrazione mancanti.
+screen_updates	Controlla la cache dei pacchetti e decidi se aggiornare il sistema.
+screen_backup	Salva file e volumi e controlla i backup scaduti.
+screen_folder	Scegli la cartella di origine, la destinazione e un filtro facoltativo.
+screen_home	Salva la cartella personale con limiti di dimensione ed esclusioni facoltativi.
+screen_etc	Scegli le cartelle di configurazione di /etc da includere nel backup.
+screen_single_volume	Salva un volume Docker per nome nella cartella scelta.
+screen_volumes	Salva i volumi Docker locali e scegli quali escludere.
+screen_containers	Esamina Docker o Podman, aggiorna i container Docker e salva i volumi.
+screen_simulate	Simula l’aggiornamento senza scaricare immagini o ricreare container.
+screen_one	Inserisci i nomi o lascia il campo vuoto per scegliere un container.
+screen_upgrade	Scegli le esclusioni prima di aggiornare i container con nuove immagini.
+screen_pick_container	Scegli il container Docker da aggiornare.
+screen_certificates	Gestisci Certbot, emetti certificati locali e genera chiavi SSH.
+screen_status	Controlla il servizio Certbot e il timer di rinnovo automatico.
+screen_renew	Prova il rinnovo con Certbot senza sostituire i certificati in uso.
+screen_install	Controlla il comando del gestore pacchetti prima di installare Certbot.
+screen_ca	Crea il certificato di una CA locale e la chiave privata di firma.
+screen_client	Genera una chiave client e firma il certificato con una CA locale.
+screen_pick_cert	Scegli il certificato della CA che emetterà quello del client.
+screen_pick_key	Scegli la chiave privata corrispondente al certificato della CA.
+screen_linux	Configura l’avvio di Bash e genera profili e alias.
+screen_autorun	Scopri come caricare la configurazione ora o all’avvio di Bash.
+screen_bashrc	Visualizza, salva o installa il file di avvio di Bash.
+screen_bash_aliases	Visualizza, salva o installa gli alias dei comandi Bash.
+screen_sudo_context	Controlla l’utente attivo e lo stato di autenticazione sudo.
+screen_sudo_audit	Verifica i gruppi e i privilegi sudo effettivi di un account.
+screen_sudo_verify	Controlla la sintassi di sudoers con visudo.
+screen_sudo_grant	Scegli un account da aggiungere al gruppo degli amministratori.
+screen_sudo_revoke	Scegli un account da rimuovere dal gruppo degli amministratori.
+screen_sudo_create	Scegli l’account per cui configurare la regola sudo.
+screen_sudo_remove	Scegli l’account per cui rimuovere la regola sudo gestita.
+screen_incident_quick	Individua guasti recenti, porte esposte e risorse insufficienti.
+screen_logs_essential	Consulta gli errori di avvio, del kernel e del sistema.
+screen_logs_auth	Esamina accessi falliti, tentativi SSH ed eventi di Fail2ban.
+screen_logs_apps	Consulta i log di server web, Docker e database.
+screen_logs_space	Trova i file e le cartelle di log che occupano più spazio.
+screen_logs_cleanup	Limita la conservazione del journal o prova ed esegui la rotazione dei log.
+screen_services_systemd	Controlla unità, timer e tempi di avvio di systemd.
+screen_services_common	Controlla quali servizi del server sono in esecuzione.
+screen_services_details	Esamina i riavvii dei servizi e le dipendenze di rete.
+screen_network_ports	Individua i processi in ascolto e le connessioni attive.
+screen_network_local	Verifica indirizzi, rotte, interfacce e configurazione DNS.
+screen_network_firewall	Verifica le regole del firewall, il NAT e le connessioni tracciate.
+screen_storage_mounts	Controlla dispositivi, file system montati e spazio libero.
+screen_storage_usage	Trova cartelle grandi e file eliminati ancora in uso.
+screen_storage_large	Imposta il percorso e i limiti di ricerca di file o cartelle grandi.
+screen_storage_health	Controlla errori dei dischi, dati SMART e pool di archiviazione.
+screen_resources_capacity	Verifica l’hardware disponibile e i limiti di sistema.
+screen_resources_usage	Confronta l’uso di CPU, memoria e disco.
+screen_resources_pressure	Verifica carenze di memoria, avvisi termici e carico della CPU.
+screen_processes_tree	Esamina l’albero dei processi e individua processi bloccati o zombie.
+screen_processes_limits	Controlla limiti, durata e memoria usata dai processi.
+screen_users_sessions	Controlla chi è connesso e gli ultimi tentativi di accesso.
+screen_users_accounts	Verifica lo stato degli account e i privilegi amministrativi.
+screen_users_ssh_cron	Controlla i file delle chiavi SSH, le attività cron e i timer.
+screen_containers_docker	Esamina container, reti, volumi e log di Docker.
+screen_containers_podman	Controlla container, pod e spazio su disco usato da Podman.
+screen_web_servers	Verifica la configurazione, gli host virtuali e lo stato dei servizi.
+screen_web_tls	Prova le risposte HTTP locali e controlla il rinnovo dei certificati.
+screen_web_logs	Individua gli IP più frequenti e gli errori recenti del server web.
+screen_databases_postgresql	Controlla cluster, connessioni e dimensioni dei database PostgreSQL.
+screen_databases_mysql	Controlla processi, limiti di connessione e log di MySQL o MariaDB.
+screen_databases_redis	Esamina statistiche, query lente e log di Redis.
+tag_unavailable	Non disponibile
+install_now	Installare ora?
+manual_install	Installa manualmente o verifica i repository configurati

@@ -1,0 +1,697 @@
+incident_quick	快速排查
+incident_01	主机概览
+incident_02	失败的服务
+incident_03	最近两小时的严重错误
+incident_04	对外开放的端口
+incident_05	CPU 占用最高的进程
+incident_06	内存占用最高的进程
+incident_07	磁盘空间与 inode 使用情况
+incident_08	内存不足事件 (OOM)
+incident_09	最近登录
+incident_10	近期 SSH 登录失败记录
+incident_follow	实时监控
+incident_11	跟踪系统日志
+incident_12	跟踪服务日志
+incident_13	监控监听端口
+incident_14	监控进程
+incident_15	监控磁盘使用情况
+logs_essential	核心日志
+logs_01	近期警告和错误
+logs_02	本次启动日志
+logs_03	上次启动日志
+logs_04	失败的 systemd 单元
+logs_05	近期内核事件
+logs_06	内核错误日志
+logs_07	Debian 和 Ubuntu 系统日志
+logs_08	RHEL 和 Fedora 系统日志
+logs_auth	身份验证与安全
+logs_09	SSH 连接尝试
+logs_10	Debian 和 Ubuntu 身份验证日志
+logs_11	RHEL 和 Fedora 身份验证日志
+logs_12	用 lastb 查看登录失败记录
+logs_13	Fail2ban 服务日志
+logs_14	Fail2ban 日志文件
+logs_15	启用的 Fail2ban jail
+logs_16	sshd jail 状态
+logs_apps	应用日志
+logs_17	Nginx 访问日志
+logs_18	Nginx 错误日志
+logs_19	Apache 访问日志
+logs_20	Apache 错误日志
+logs_21	Docker 守护进程日志
+logs_22	PostgreSQL 日志
+logs_23	MySQL 和 MariaDB 日志
+logs_24	Redis 日志
+logs_space	日志存储
+logs_25	系统日志磁盘占用
+logs_26	各日志目录的磁盘占用
+logs_27	最大的日志文件
+logs_28	已轮转或压缩的日志
+logs_cleanup	清理日志
+logs_29	限制日志保留时间
+logs_30	限制日志大小
+logs_31	模拟日志轮转
+logs_32	强制日志轮转
+services_systemd	系统服务
+services_01	失败的服务
+services_02	正在运行的服务
+services_03	已启用的服务
+services_04	活动定时器
+services_05	活动套接字
+services_06	近期 systemd 任务
+services_07	各单元的启动耗时
+services_08	启动关键路径
+services_common	常用服务状态
+services_09	SSHD
+services_10	Fail2ban
+services_11	UFW
+services_12	Docker
+services_13	Nginx
+services_14	Apache
+services_15	PostgreSQL
+services_16	MySQL / MariaDB
+services_17	Redis
+services_18	Cron
+services_details	服务详情
+services_19	SSH 状态和重启次数
+services_20	Nginx 状态和重启次数
+services_21	network-online 反向依赖
+network_ports	端口与连接
+network_01	按进程查看 TCP 和 UDP 端口
+network_02	TCP 监听端口
+network_03	UDP 监听端口
+network_04	已建立的连接
+network_05	套接字摘要
+network_06	按远程 IP 统计连接
+network_07	用 lsof 查看监听端口
+network_local	本地网络与路由
+network_08	IP 地址
+network_09	路由
+network_10	网关与接口
+network_11	网络邻居
+network_12	用 resolvectl 查看 DNS
+network_13	查看 resolv.conf 中的 DNS
+network_14	接口统计
+network_firewall	防火墙与对外开放情况
+network_15	UFW 详细状态
+network_16	nftables 规则
+network_17	IPv4 iptables 规则
+network_18	IPv4 NAT 规则
+network_19	firewalld
+network_20	连接跟踪摘要
+storage_mounts	磁盘与挂载点
+storage_01	磁盘占用
+storage_02	inode 使用情况
+storage_03	块设备与文件系统
+storage_04	挂载树
+storage_05	当前挂载点
+storage_06	有效的 fstab 条目
+storage_07	交换空间
+storage_usage	存储占用
+storage_08	根目录下最大的目录
+storage_09	/var 下最大的目录
+storage_10	大文件
+storage_11	已删除但仍打开的文件
+storage_12	系统日志磁盘占用
+storage_13	/var/log 磁盘占用
+storage_large	自定义查找
+storage_14	最大的目录
+storage_15	最大的文件
+storage_health	存储健康状况
+storage_16	内核磁盘错误
+storage_17	sda 的 SMART 状态
+storage_18	nvme0 的 SMART 状态
+storage_19	软件 RAID
+storage_20	LVM 卷
+storage_21	ZFS 存储池
+resources_capacity	系统容量
+resources_01	运行时间和平均负载
+resources_02	内存
+resources_03	CPU
+resources_04	硬件概览
+resources_05	系统文件数限制
+resources_06	当前用户的资源限制
+resources_usage	资源使用情况
+resources_07	按 CPU 使用率排序
+resources_08	按内存占用排序
+resources_09	各进程的线程数
+resources_10	虚拟内存统计
+resources_11	磁盘 I/O 统计
+resources_12	处理器统计
+resources_13	各 cgroup 的资源使用情况
+resources_pressure	资源压力
+resources_14	内存不足事件 (OOM)
+resources_15	内核温度警告
+resources_16	各处理器负载
+processes_tree	进程检查
+processes_01	进程树
+processes_02	带 ID 的进程树
+processes_03	僵尸进程
+processes_04	不可中断睡眠的进程
+processes_05	打开文件最多的进程
+processes_06	监听端口的进程
+processes_limits	进程限制与诊断
+processes_07	默认打开文件数和进程数限制
+processes_08	各用户的进程数
+processes_09	运行时间最长的命令
+processes_10	内存占用最高的服务
+users_sessions	会话与登录
+users_01	已登录用户
+users_02	会话摘要
+users_03	最近登录
+users_04	各账户上次登录时间
+users_05	登录失败记录
+users_accounts	账户与权限
+users_06	使用交互式 shell 的账户
+users_07	UID 为 0 的用户
+users_08	sudo 组
+users_09	wheel 组
+users_10	生效的 sudoers 规则
+users_11	已锁定的账户
+users_12	无密码账户
+users_ssh_cron	SSH 与计划任务
+users_13	公钥文件
+users_14	SSH 目录权限
+users_15	当前用户的 crontab
+users_16	系统 cron 任务
+users_17	系统定时器
+containers_docker	Docker
+containers_01	运行中的容器
+containers_02	所有容器
+containers_03	容器资源占用
+containers_04	Docker 磁盘占用
+containers_05	Docker 网络
+containers_06	Docker 卷
+containers_07	Compose 项目
+containers_08	近期 Docker 事件
+containers_09	运行中容器的日志
+containers_10	正在重启的容器
+containers_podman	Podman
+containers_11	运行中的 Podman 容器
+containers_12	所有 Podman 容器
+containers_13	Podman 容器组
+containers_14	Podman 磁盘占用
+web_servers	Nginx 和 Apache
+web_01	检查 Nginx 配置
+web_02	启用的 Nginx 虚拟主机
+web_03	Nginx 状态
+web_04	检查 Apache 配置
+web_05	Apache 虚拟主机
+web_06	Apache 状态
+web_tls	本机 HTTP 与 TLS
+web_07	Web 监听端口
+web_08	本机 HTTP 响应
+web_09	本机 HTTPS 响应
+web_10	证书到期日期
+web_11	Certbot 续期
+web_12	Certbot 日志
+web_logs	Web 日志
+web_13	Nginx 日志中最常见的 IP
+web_14	近期 Nginx 错误
+web_15	Apache 日志中最常见的 IP
+web_16	近期 Apache 错误
+databases_postgresql	PostgreSQL
+databases_01	PostgreSQL 服务
+databases_02	Debian 和 Ubuntu 上的集群
+databases_03	PostgreSQL 连接
+databases_04	数据库大小
+databases_05	PostgreSQL 日志
+databases_mysql	MySQL / MariaDB
+databases_06	MySQL 服务
+databases_07	MySQL 进程
+databases_08	MySQL 状态
+databases_09	MySQL 连接数及上限
+databases_10	MySQL 和 MariaDB 日志
+databases_redis	Redis
+databases_11	Redis 服务
+databases_12	Redis 统计
+databases_13	Redis 慢查询
+databases_14	Redis 日志
+app	Linux 管理
+overview	系统概览
+diagnostics	诊断
+management	管理
+security	安全
+selfcheck	检查安装
+review	完整安全检查
+server	服务器诊断
+backup	备份
+certificates	证书
+ssh	SSH 密钥
+linux	Linux 环境
+containers	容器
+search	搜索
+language	语言
+help	帮助
+exit	退出
+back	返回
+cancel	取消
+select	请选择
+invalid	输入无效，请重试。
+cancelled	已取消
+pause	按回车键继续
+confirm	输入 CONFIRM 以继续
+no_confirms	无需输入 CONFIRM。仍会询问是非问题，并保留自动恢复功能。
+critical	此操作可能更改系统。
+yes	是
+no	否
+done	已完成
+failed	失败
+summary	摘要
+missing	缺少依赖项
+need_root	需要管理员权限
+authenticate	需要管理员身份验证
+unsupported	Debian、Ubuntu、Fedora 和 RHEL 支持引导式更改。
+unknown	未验证
+na	不适用
+attention	注意
+ok	正常
+command	命令
+purpose	用途
+group	组
+privilege	权限
+effect	影响
+memory	内存
+disk	磁盘
+uptime	运行时间
+failed_units	失败的单元
+updates	更新
+cached	仅本地缓存
+usage	用法
+source	来源
+target	目标
+name	名称
+user	用户
+preview	预览
+run	立即执行？
+no_results	没有匹配项。
+next	下一页
+previous	上一页
+all	全部
+filters	筛选
+details	详情
+duration	耗时
+warning	无法自动回滚
+incident	事件排查
+logs	日志
+services	服务
+network	网络和防火墙
+storage	存储
+resources	CPU、内存和 I/O
+processes	进程
+users	用户和计划任务
+web	Web / TLS
+databases	数据库
+why_incident	检查系统是否出现故障迹象。
+why_logs	查看事件和错误以排查问题。
+why_services	检查服务状态、依赖关系和近期故障。
+why_network	检查网络连接和对外开放情况。
+why_storage	排查存储问题并检查磁盘占用。
+why_resources	查找资源瓶颈。
+why_processes	查看进程和资源限制。
+why_users	检查账户、访问权限和计划任务。
+why_containers	检查容器负载和资源占用。
+why_web	检查 Web 服务器及证书。
+why_databases	检查数据库连接和活动。
+why_live	实时监控。按 Ctrl+C 返回。
+skip_live	批量执行时跳过
+why_retention	按指定限制删除旧的系统日志。
+why_simulate	检查日志轮转规则，不执行轮转。
+why_rotate	按照系统配置强制轮转日志。
+choose_many	按编号选择
+favorites	本次会话收藏
+limit	最多显示条数
+depth	目录深度
+minimum	最小文件大小
+mounts	包含其他文件系统？此操作可能较慢。
+service	服务名称
+retention	保留期限
+size	大小上限
+list_only	仅预览。使用 --run 运行只读诊断。
+denied	权限不足
+arguments	选项无效或缺少参数
+folder	目录
+home	主目录
+single_volume	单个 Docker 卷
+volumes	本地 Docker 卷
+cleanup	检查备份保留策略
+routine	备份流程
+status	服务状态
+renew	模拟续期
+install	安装
+latest	更新证书副本
+ca	创建证书颁发机构
+client	签发客户端证书
+generate	生成
+autorun	Shell 初始化
+browse	浏览命令
+one	更新选定容器
+upgrade	更新所有容器
+simulate	模拟更新
+optional	可选
+pattern	文件名模式
+exclude	排除
+items	用英文逗号分隔各项
+days	天
+weeks	周
+months	月
+apply_clean	预览后执行清理？
+comment	注释
+algorithm	算法
+about	自由软件，不提供担保。可根据 GPLv3 或更高版本重新分发。
+form	输入 /0 取消，按回车键接受默认值。
+onboarding	服务器配置向导
+firewall	防火墙
+packages	系统工具
+admin	管理员与公钥
+etc	/etc
+bashrc	.bashrc
+bash_aliases	.bash_aliases
+sshd	SSHD
+sudo	sudo
+fail2ban	Fail2ban
+docker	Docker
+podman	Podman
+verify	校验归档
+estimate	源数据大小估计值
+space	可用空间
+skip	已跳过
+exists	目标已存在或不安全
+delete	永久删除列出的备份
+dry	仅模拟，未删除数据。
+modified	预览后文件已更改。操作已停止。
+unchanged	未更改
+skipped_job	未选择备份任务
+inc	包含
+self_files	安装文件
+self_path	可选目录不在 PATH 中
+self_permissions	用户组或其他用户有写权限
+self_read	文件不存在或不可读
+self_exec	文件不可执行
+self_checks	已执行的检查
+self_dep	各功能的可选依赖
+self_os	操作系统
+secure_summary	安全检查摘要
+correct	查看建议的更改？
+export	保存当前报告？
+report	新报告文件
+configured	建议的配置
+container_scope	当前在容器中运行。宿主机上的结果可能不同。
+empty	尚未执行检查
+recovery	将创建受保护的备份。更改 SSH 或防火墙后须在五分钟内重新连接。
+second	保留当前会话。在另一终端使用公钥登录并测试 sudo -v。
+access	在另一个会话中，公钥登录和 sudo 都成功了吗？
+access_ok	操作员已确认访问权限
+actions	操作
+area	查看此步骤？
+check_user	请选择已有的非 root 账户。
+permission	权限不足。
+transaction_error	操作未完成。请查看恢复结果。
+admin_select	选择已有账户
+admin_create	创建带主目录和 Bash 的本地账户
+admin_ssh	安装公钥？
+admin_input	公钥文件路径或一行公钥
+admin_add	添加公钥并保留已有密钥
+admin_grant	通过用户组授予管理员权限
+apt_cache	本地软件包索引
+stale	超过 24 小时
+available	本地缓存中有可用更新。
+no_updates	在本地缓存中未找到更新。
+refresh	刷新软件包索引
+apply_updates	安装系统更新。服务可能会重启。
+restart	系统提示需要重启。请手动检查。
+auto_updates	当前自动更新设置
+suggest	显示安装命令？
+install_notice	此软件包可能会启动服务。
+jail	在检测到的端口上启用 SSH jail，保留其他 jail。
+inactive	服务未运行
+active	服务正在运行
+not_found	未找到
+check_fail	检查失败
+not_running	服务有响应，但 SSH jail 无响应。
+ssh_context	当前连接实际生效的 SSH 配置
+syntax	语法检查
+ports	监听端口
+reference	建议值
+ssh_limits	其他连接和 Match 规则可能不同。保留多因素身份验证、端口和监听地址。
+ssh_preserve	保留密码登录以支持多因素身份验证。
+use	包含在建议配置中？
+fire_add	允许流量
+fire_del	移除指定的允许规则
+fire_enable	启用 UFW，拒绝入站并允许出站
+protocol	协议
+port	端口
+zone	活动区域
+review_ports	启用防火墙前，请检查应用程序和 SSH 所需的所有端口。
+coverage	这些规则能保留访问权限吗？
+fire_unsafe	存在未知或冲突的规则。请手动检查。
+fw_docker	请单独检查 Docker 端口。发布端口不代表可从互联网访问。
+fire_live	请选择活动区域。验证访问权限后才会永久保存规则。
+sudo_rule	托管规则
+sudo_grant	将用户添加到组
+sudo_revoke	从组中移除用户
+sudo_lost	这可能会撤销管理员权限。
+sudo_context	当前权限
+sudo_audit	审核用户
+sudo_verify	验证 sudoers
+sudo_create	创建或更新托管规则
+sudo_remove	删除托管规则
+sudo_effective	请检查上述实际权限。
+sudo_warning	请检查免密访问权限。
+sudo_full	完全访问
+sudo_limited	仅限指定命令
+sudo_absolute	用英文逗号分隔可执行文件的绝对路径
+sudo_no_pass	允许免密访问？
+sudo_abort	文件未受托管。已拒绝操作。
+restore	已恢复之前的配置
+recovery_failed	恢复失败
+restore_manual	以 root 身份手动恢复
+timer	请测试新的 SSH 连接和 sudo。输入 CONFIRM 保留更改，剩余时间
+timer_check	新的 SSH 登录和 sudo 都成功了吗？保留更改吗？
+pending	待恢复
+blocked	操作已阻止
+check_access	无法自动删除 SSH 端口规则。
+required_timer	无法安排自动恢复。未应用任何更改。
+docker_socket	无法访问 Docker。只有本地 Unix 套接字支持提权。
+docker_empty	未找到容器
+docker_review	为本次检查记录例外？
+reason	原因（请勿包含敏感信息）
+host_mode	宿主机网络
+privileged	特权容器
+docker_root	检查进程的实际权限
+sensitive	敏感挂载
+docker_safe	本次检查未发现问题
+docker_limit	只读挂载的套接字仍可能允许 API 请求。此检查不会重建容器。
+admin_pass	已创建账户，但尚未设置密码。请在使用前完成配置。
+public	公钥
+private	私钥
+certificate	证书
+pair	私钥与证书不匹配。
+selected	已选择
+reverting	正在恢复原容器
+reverted	已回滚
+shared	共享命名空间
+wait	等待健康检查
+short_timeout	超时时间短于预计时间
+estimate_time	预计时间
+absolute	需要绝对路径
+tty	需要交互式终端
+busy	已有更新正在进行
+pending_hint	处理待恢复状态前请检查原容器。
+recreate	拉取镜像并重建所选容器。服务可能短暂中断。
+local_image	本地构建的镜像
+no_remote	未检查远程镜像是否可用。
+stop_batch	恢复失败，已停止批量操作。
+assume	跳过确认
+state	持久状态目录
+health	健康检查超时时间（秒）
+image_help	仅替换已更改的镜像。已停止的容器保持停止状态。
+need_source	请使用 source 在当前会话中加载。
+backup_verify	替换文件之前会先备份。
+updated	已更新
+examined	已检查
+excluded	已排除
+pull	镜像下载失败
+transient	不支持此容器状态
+local_only	仅支持本地 Docker Unix 套接字。
+docker_caps	额外的系统权限
+docker_port	发布的端口
+restrict_state	请使用当前用户拥有的专用私有目录。
+incomplete	证书文件不完整
+nav_server	服务器诊断
+nav_security	安全与访问
+nav_backup	备份与保留
+nav_containers	容器
+nav_certificates	证书与密钥
+nav_linux	Shell 环境
+nav_quick	快速访问
+hint_server	日志、服务、网络和性能
+hint_security	SSH、sudo、防火墙和审计
+hint_backup	文件、配置和卷
+hint_containers	Docker、Podman 和 Docker 更新
+hint_certificates	Certbot、CA 和 SSH 密钥
+hint_linux	Bash、别名和启动配置
+tag_read	只读
+tag_change	更改
+tag_delete	可能删除
+tag_sudo	sudo
+tag_live	实时
+tag_simulate	模拟
+tag_guided	引导
+tag_link	快捷方式
+tag_all	全部
+investigation	问题排查
+infrastructure	基础设施
+applications	应用与账户
+catalog	命令目录
+browse_all	浏览所有命令
+print_catalog	完整目录
+preparation	审计与准备
+remote_access	账户与远程访问
+protection	防护
+maintenance	维护
+audit	审计
+admin_groups	管理员组
+sudo_rules	sudoers 规则
+files	文件与配置
+retention_group	备份流程与保留策略
+docker_updates	Docker 更新
+certbot_group	Certbot 与续期
+issuance	本地签发
+access_keys	访问密钥
+shell_files	Shell 文件
+nav_review	检查服务器安全
+nav_onboarding	设置新服务器
+nav_summary	查看或导出摘要
+nav_admin	设置管理员和公钥
+nav_sudo	管理 sudo 权限
+nav_sshd	检查 SSH 服务配置
+nav_firewall	检查防火墙规则
+nav_fail2ban	配置 Fail2ban
+nav_docker	审计 Docker 安全
+nav_packages	检查系统工具
+nav_updates	检查并应用系统更新
+nav_folder	备份文件夹
+nav_home	备份主目录
+nav_etc	备份 /etc 配置
+nav_single_volume	备份单个 Docker 卷
+nav_volumes	备份所有 Docker 卷
+nav_routine	运行备份流程
+hint_cleanup	先列出过期备份，再按需删除。
+hint_routine	组合备份 /etc、主目录和 Docker 卷，可选择清理。
+nav_status	检查服务和定时任务
+nav_install	安装 Certbot
+hint_latest	将最新的完整证书组复制到 *_last.pem 文件。
+nav_ssh	生成 SSH 密钥对
+hint_ssh	使用 Ed25519 或 RSA 创建公钥和私钥。
+nav_inspect_docker	检查 Docker
+nav_inspect_podman	检查 Podman
+nav_autorun	查看启动说明
+nav_bashrc	生成 .bashrc
+nav_bash_aliases	生成 .bash_aliases
+view_file	预览内容
+save_file	保存到其他文件
+navigate	移动   回车选择   或输入选项
+key_overview	G
+key_review	A
+key_selfcheck	J
+key_language	Y
+key_server	F
+key_previous	S
+key_next	X
+key_favorites	C
+key_print_catalog	M
+key_all	Q
+screen_help	查看快捷键、启动选项和命令示例。
+screen_language	选择本次会话使用的语言。
+screen_search_input	输入操作、工具或命令名称以在菜单中搜索。
+screen_find_input	搜索命令的名称、说明和参数。
+screen_search	打开匹配的操作或搜索服务器命令目录。
+screen_overview	查看资源使用情况、故障服务和缓存中的更新。
+screen_selfcheck	检查项目文件、权限和依赖项。
+screen_server	选择模块以检查服务器。
+screen_filters	按所需权限和对系统的影响筛选命令。
+screen_catalog	选择命令，在运行前查看详情。
+screen_favorites	查看本次会话中收藏的命令。
+screen_find	查看与搜索词匹配的命令。
+screen_print_catalog	查看所有命令的详情，不执行命令。
+screen_preview	核对所选命令、所需权限及其影响。
+screen_security	检查服务器访问权限和防护措施。
+screen_review	检查访问权限、网络规则、更新和 Docker 安全配置。
+screen_onboarding	逐步配置管理员账户并检查服务器防护措施。
+screen_summary	查看本次会话的检查结果并按需保存报告。
+screen_admin	选择或创建账户并配置 SSH 和 sudo 权限。
+screen_sudo	审核权限并管理管理员访问权。
+screen_sudo_rule	允许所有命令或将 sudo 限制为指定的可执行文件。
+screen_firewall_rules	选择要对入站流量规则进行的更改。
+screen_sshd	检查 SSH 身份验证方式和建议的更改。
+screen_firewall	在更改访问权限前检查现行规则和监听端口。
+screen_fail2ban	检查服务状态及针对反复 SSH 登录失败的防护措施。
+screen_docker	检查容器权限、挂载和发布的端口。
+screen_packages	查找服务器上缺少的管理工具。
+screen_updates	检查软件包缓存并决定是否更新系统。
+screen_backup	备份文件和卷并检查已过期的备份。
+screen_folder	选择源目录和目标位置，可按文件名模式筛选。
+screen_home	备份主目录，可设置大小限制和排除项。
+screen_etc	选择要备份的 /etc 配置目录。
+screen_single_volume	按名称将一个 Docker 卷备份到指定目录。
+screen_volumes	备份本地 Docker 卷并选择要跳过的卷。
+screen_containers	检查 Docker 或 Podman，更新 Docker 容器并备份卷。
+screen_simulate	预览更新，不拉取镜像也不重建容器。
+screen_one	输入容器名称或留空以从列表中选择一个容器。
+screen_upgrade	选择要排除的容器，然后更新镜像已变化的容器。
+screen_pick_container	选择要更新的 Docker 容器。
+screen_certificates	管理 Certbot、签发本地证书并生成 SSH 密钥。
+screen_status	检查 Certbot 服务及自动续订定时器。
+screen_renew	使用 Certbot 测试续订，不替换正在使用的证书。
+screen_install	安装 Certbot 前先核对软件包管理命令。
+screen_ca	创建本地 CA 证书及其签名私钥。
+screen_client	生成客户端密钥并使用本地 CA 签发证书。
+screen_pick_cert	选择为该客户端签发证书的 CA 证书。
+screen_pick_key	选择与所选 CA 证书匹配的私钥。
+screen_linux	配置 Bash 启动方式并生成配置文件和别名。
+screen_autorun	查看如何立即加载配置或在 Bash 启动时加载。
+screen_bashrc	预览、保存或安装生成的 Bash 启动文件。
+screen_bash_aliases	预览、保存或安装生成的 Bash 命令别名。
+screen_sudo_context	检查当前用户和 sudo 身份验证状态。
+screen_sudo_audit	检查账户所属的组及实际 sudo 权限。
+screen_sudo_verify	用 visudo 检查 sudoers 语法。
+screen_sudo_grant	选择要加入管理员组的账户。
+screen_sudo_revoke	选择要移出管理员组的账户。
+screen_sudo_create	选择要配置 sudo 规则的账户。
+screen_sudo_remove	选择要删除其托管 sudo 规则的账户。
+screen_incident_quick	查找近期故障、暴露的端口和资源短缺问题。
+screen_logs_essential	查看启动、内核和系统错误。
+screen_logs_auth	检查登录失败记录、SSH 连接尝试和 Fail2ban 事件。
+screen_logs_apps	查看 Web 服务器、Docker 和数据库日志。
+screen_logs_space	找出占用空间最多的日志文件和目录。
+screen_logs_cleanup	限制 journal 保留量，或测试和执行日志轮转。
+screen_services_systemd	查看 systemd 单元、定时器和启动耗时。
+screen_services_common	检查常用服务器服务是否正在运行。
+screen_services_details	排查服务重启和网络依赖关系。
+screen_network_ports	查找监听端口的进程和活动连接。
+screen_network_local	查看地址、路由、网络接口和 DNS 配置。
+screen_network_firewall	查看防火墙规则、地址转换和连接跟踪信息。
+screen_storage_mounts	查看设备、已挂载的文件系统和可用空间。
+screen_storage_usage	查找大型目录和尚在使用的已删除文件。
+screen_storage_large	设置查找大文件或大型目录的路径和限制。
+screen_storage_health	查看磁盘错误、SMART 数据和存储池。
+screen_resources_capacity	查看可用硬件和系统限制。
+screen_resources_usage	比较 CPU、内存和磁盘使用情况。
+screen_resources_pressure	排查内存不足、温度警报和 CPU 负载问题。
+screen_processes_tree	查看进程树并查找阻塞进程或僵尸进程。
+screen_processes_limits	查看进程限制、运行时长和内存消耗。
+screen_users_sessions	查看当前在线用户和最近的登录尝试。
+screen_users_accounts	检查账户状态和管理员权限。
+screen_users_ssh_cron	查看 SSH 密钥文件、cron 任务和系统定时器。
+screen_containers_docker	检查 Docker 容器、网络、卷和日志。
+screen_containers_podman	检查 Podman 容器、Pod 和磁盘使用情况。
+screen_web_servers	检查服务器配置、虚拟主机和服务状态。
+screen_web_tls	测试本地 HTTP 响应并检查证书续订情况。
+screen_web_logs	查找访问频繁的客户端 IP 和近期的 Web 服务器错误。
+screen_databases_postgresql	查看 PostgreSQL 集群、连接和数据库大小。
+screen_databases_mysql	查看 MySQL 或 MariaDB 的进程、连接限制和日志。
+screen_databases_redis	查看 Redis 统计数据、慢查询和日志。
+tag_unavailable	不可用
+install_now	立即安装？
+manual_install	请手动安装或检查已配置的软件源
