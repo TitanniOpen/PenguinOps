@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="PenguinOps">
+  <g fill="#0b1e3d">
+    <path stroke="#68caff" stroke-width="2.5" d="M128 12C80 12 54 53 54 90Q54 101 58 110C36 136 4 173 20 184Q25 188 46 178C49 219 81 238 128 238S207 219 210 178Q231 188 236 184C252 173 220 136 198 110Q202 101 202 90C202 53 176 12 128 12Z"/>
+    <path fill="#194bdb" d="M128 97C88 97 57 146 57 184C57 218 87 232 128 232S199 218 199 184C199 146 168 97 128 97Z"/>
+    <path fill="#fff" d="M128 61C109 31 66 44 66 80C66 107 96 126 118 112Q128 120 138 112C160 126 190 107 190 80C190 44 147 31 128 61Z"/>
+    <path d="M91 71Q88 69 90 66Q91 65 94 66L110 74A12 12 0 1 1 93 72ZM165 71Q168 69 166 66Q165 65 162 66L146 74A12 12 0 1 0 163 72Z"/>
+    <g fill="white"><circle cx="95" cy="77" r="3.5"/><circle cx="154" cy="77" r="3.5"/></g>
+    <path fill="#52dffc" d="M116 96Q111 90 128 90T140 96L131 106Q128 109 125 106Z"/>
+    <path fill="none" stroke="#5be5ff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" d="M90 144L122 163L90 183M137 181H169"/>
+    <path fill="#67d2ff" d="M75 243C58 243 75 218 94 218S128 243 111 243ZM145 243C128 243 143 218 162 218S198 243 181 243Z"/>
+  </g>
+</svg>

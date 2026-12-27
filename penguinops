@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+set -euo pipefail
+launcher=$(realpath -e -- "$0")
+export PO_LAUNCHED=1
+exec "${launcher%/*}/bin/po-menu.sh" "$@"

@@ -1,0 +1,10 @@
+Package: penguinops
+Architecture: all
+Section: admin
+Priority: optional
+Maintainer: TitanniOpen <17008092+anderbytes@users.noreply.github.com>
+Homepage: https://github.com/TitanniOpen/PenguinOps
+Depends: bash (>= 5), coreutils, findutils, grep, sed, mawk | awk
+Description: Terminal toolkit for Linux server administration
+ Review diagnostics, back up data and manage access, containers and
+ certificates from an interactive Bash menu or individual scripts.
