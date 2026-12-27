@@ -1,0 +1,39 @@
+# Credentials and local settings
+.env
+.env.*
+*.local
+*.secret
+*.secrets
+*.pem
+*.key
+*.crt
+*.csr
+*.srl
+*.p12
+*.pfx
+*.openssh.pub
+id_rsa
+id_ed25519
+**/private/
+**/.ssh/
+
+# Operational state, reports and archives
+*.tar.gz
+*_penguinops_metadata.db
+.penguinops.*
+Backups/
+reports/
+pending-*/
+attempt-*-reverted/
+*.log
+*.tmp
+*.bak
+tmp/
+temp/
+
+# Tooling
+/dist/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
